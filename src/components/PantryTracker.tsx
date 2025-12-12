@@ -94,44 +94,44 @@ export function PantryTracker() {
   if (loading) {
     return (
       <div className="flex justify-center items-center h-64">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600"></div>
+        <div className="loading-spinner w-12 h-12 border-4 border-primary/20 border-t-primary rounded-full"></div>
       </div>
     );
   }
 
   return (
-    <div className="max-w-6xl mx-auto space-y-6">
+    <div className="max-w-6xl mx-auto space-y-8 animate-fade-in">
       {/* Filter Buttons */}
-      <div className="flex justify-center space-x-4">
+      <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
         <button
           onClick={() => setFilter('all')}
-          className={`px-6 py-2 rounded-lg font-medium transition-colors ${
+          className={`px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 card-hover ${
             filter === 'all'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+              ? 'btn-primary text-primary-foreground shadow-lg'
+              : 'bg-card text-card-foreground hover:bg-accent border border-border'
           }`}
         >
           All Items ({items.length})
         </button>
         <button
           onClick={() => setFilter('refrigerator')}
-          className={`px-6 py-2 rounded-lg font-medium transition-colors ${
+          className={`px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 card-hover ${
             filter === 'refrigerator'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+              ? 'btn-primary text-primary-foreground shadow-lg'
+              : 'bg-card text-card-foreground hover:bg-accent border border-border'
           }`}
         >
-          Refrigerator ({items.filter(i => i.location === 'refrigerator').length})
+          🧊 Refrigerator ({items.filter(i => i.location === 'refrigerator').length})
         </button>
         <button
           onClick={() => setFilter('pantry')}
-          className={`px-6 py-2 rounded-lg font-medium transition-colors ${
+          className={`px-6 py-3 rounded-xl font-semibold text-sm transition-all duration-200 card-hover ${
             filter === 'pantry'
-              ? 'bg-blue-600 text-white'
-              : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+              ? 'btn-primary text-primary-foreground shadow-lg'
+              : 'bg-card text-card-foreground hover:bg-accent border border-border'
           }`}
         >
-          Pantry ({items.filter(i => i.location === 'pantry').length})
+          🥫 Pantry ({items.filter(i => i.location === 'pantry').length})
         </button>
       </div>
 

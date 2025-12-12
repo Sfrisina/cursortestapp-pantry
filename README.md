@@ -1,15 +1,17 @@
-# Pantry Tracker
+# 🍳 PantryTracker
 
-A modern web application to track items in your refrigerator and pantry.
+A modern, beautiful web application to track items in your refrigerator and pantry with smart expiration alerts and dark mode support.
 
-## Features
+## ✨ Features
 
-- Track items with name, brand, quantity, and expiration dates
-- Separate storage for refrigerator and pantry items
-- Modern, responsive UI built with Next.js and Tailwind CSS
-- Real-time database with Supabase
-- Add, edit, and delete items
-- Expiration date alerts
+- 🎨 **Modern UI**: Beautiful, responsive design with smooth animations
+- 🌙 **Dark Mode**: Toggle between light, dark, and system themes
+- 📱 **Mobile-First**: Optimized for all screen sizes
+- 🥫 **Smart Inventory**: Track items in refrigerator and pantry separately
+- ⏰ **Expiration Alerts**: Visual indicators for expired and soon-to-expire items
+- ⚡ **Real-time Database**: Powered by Supabase for instant updates
+- 🎯 **Intuitive UX**: Easy-to-use forms and interactions
+- 🎭 **Theme Persistence**: Remembers your theme preference
 
 ## Setup
 
@@ -31,12 +33,12 @@ A modern web application to track items in your refrigerator and pantry.
    - Create a new project at [supabase.com](https://supabase.com)
    - Go to Settings > API to get your project URL and anon key
 
-4. Create environment variables:
-   - Copy `.env.example` to `.env.local`
-   - Fill in your Supabase credentials:
+4. Configure environment variables:
+   - The `.env.local` file has been created for you
+   - Fill in your Supabase credentials in `.env.local`:
    ```
-   NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
-   NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+   NEXT_PUBLIC_SUPABASE_URL=your_actual_supabase_project_url
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=your_actual_supabase_anon_key
    ```
 
 5. Set up the database:
@@ -70,18 +72,30 @@ A modern web application to track items in your refrigerator and pantry.
 
 7. Open [http://localhost:3000](http://localhost:3000) in your browser
 
+## 🎨 UI Features
+
+- **Dark Mode**: Click the theme toggle in the header to switch between light, dark, and system themes
+- **Responsive Design**: Works beautifully on desktop, tablet, and mobile devices
+- **Smooth Animations**: Enjoy hover effects, transitions, and loading animations
+- **Modern Cards**: Clean, card-based design for better organization
+- **Smart Filters**: Filter items by refrigerator or pantry with visual indicators
+
 ## Usage
 
-- Click "Add New Item" to add items to your inventory
-- Use the filter buttons to view items by location
-- Edit items by clicking the "Edit" button
-- Delete items by clicking the "Delete" button
-- Items will show expiration alerts when they're close to expiring or have expired
+- 🎯 **Add Items**: Click the prominent "Add New Item" button to add items to your inventory
+- 🔍 **Filter Items**: Use the location filter buttons to view refrigerator or pantry items
+- ✏️ **Edit Items**: Click the "Edit" button on any item to modify its details
+- 🗑️ **Delete Items**: Remove items with the delete button (confirmation required)
+- ⚠️ **Expiration Alerts**: Watch for visual indicators when items are expired or expiring soon
+- 🌙 **Theme Toggle**: Switch between light, dark, and system themes using the header toggle
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- Next.js 15
-- React 18
-- TypeScript
-- Tailwind CSS
-- Supabase (PostgreSQL database)
+- **Next.js 15** - React framework with App Router
+- **React 18** - UI library with modern features
+- **TypeScript** - Type-safe JavaScript
+- **Tailwind CSS** - Utility-first CSS framework
+- **Supabase** - Real-time PostgreSQL database
+- **Context API** - Theme state management
+- **CSS Variables** - Dynamic theming system
+- **Responsive Design** - Mobile-first approach
